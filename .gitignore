@@ -1,0 +1,19 @@
+# Ignore everything
+*
+
+# Except the following files and directories
+!.gitignore
+!README.md
+!LICENSE
+
+# Allow .c and .h files
+!*.c
+!*.h
+
+# Allow .png files
+!*.png
+!*.jpeg
+
+
+# Allow directories (you may want to include specific directories like include and src)
+!*/
