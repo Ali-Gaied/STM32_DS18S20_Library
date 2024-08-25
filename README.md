@@ -25,7 +25,7 @@ For reliable communication and accurate temperature conversion, the DS18S20 requ
 Refer to the DS18S20 datasheet for the exact circuit configuration.
 
 ### Example Wiring:
-![Wiring Diagram](images/wiring_diagram.jpeg)
+![Wiring Diagram](images/Wiring_Diagram.jpeg)
 
 ## Installation
 
