@@ -51,7 +51,7 @@ int main(void) {
     DS18S20_Init(GPIO_Pin_X, GPIO_Pin_Y);  // Replace with your pin configuration
     
     while (1) {
-        float temperature = DS18S20_GetTemperature();
+        float temperature = ReadTemperature();
         // Use the temperature value as needed
     }
 }
