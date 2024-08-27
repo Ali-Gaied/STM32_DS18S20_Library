@@ -73,4 +73,4 @@ This library is open-source and distributed under the MIT License. See LICENSE f
 
 ## Acknowledgments
 - Based on the OneWire library by Paul Stoffregen.
-- A special thanks to Oussama Bzeouich, who has been a tremendous help throughout this project. As an experienced engineer and a former senior of mine from engineering school, Oussama generously shared his expertise in embedded systems. His insights and support have been invaluable, and I’m grateful for his guidance and encouragement. You can connect with Oussama on LinkedIn: linkedin.com/in/oussama-bzeuich.
+- A special thanks to Oussama Bzeouich, who has been a tremendous help throughout this project. As an experienced engineer and a former senior of mine from engineering school, Oussama generously shared his expertise in embedded systems. His insights and support have been invaluable, and I’m grateful for his guidance and encouragement. You can connect with Oussama on LinkedIn: Oussama Bzeouich.
